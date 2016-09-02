@@ -8,7 +8,7 @@ The Data-model
 It’s a simple model to paginate a list of movies by the genre or the director. It will include a basic search on the title and description of the movie
 
 The View (index.ctp)
-
+<pre><code>
 <div class="filters">
 		<h3>Filters</h3>
 		<?php
@@ -31,9 +31,11 @@ The View (index.ctp)
 		echo $this->Form->end();
 		?>
 	</div>
+</code></pre>
 
 The Controller (MoviesController.php)
 
+<pre><code>
 public function index() {
 		$conditions = array();
 		//Transform POST into GET
@@ -90,4 +92,4 @@ public function index() {
 		$this->set('search', isset($this->params['named']['search']) ? $this->params['named']['search'] : "");
 	}
 
-
+</code></pre>

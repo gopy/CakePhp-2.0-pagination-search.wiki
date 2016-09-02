@@ -13,9 +13,7 @@ Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/
 
 <h3>The View (index.ctp)</h3>
 <pre><code>
-<div class="filters">
-		<h3>Filters</h3>
-		<?php
+<?php
 		// The base url is the url where we'll pass the filter parameters
 		$base_url = array('controller' => 'movies', 'action' => 'index');
 		echo $this->Form->create("Filter",array('url' => $base_url, 'class' => 'filter'));
@@ -34,7 +32,7 @@ Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/
 		echo "</div>";
 		echo $this->Form->end();
 		?>
-	</div>
+	
 </code></pre>
 
 <h3>The Controller (MoviesController.php)</h3>

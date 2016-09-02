@@ -1,4 +1,4 @@
-<h1>Welcome to the CakePhp-2.0-pagination-search </h2>
+<h1>CakePhp-2.0-pagination-search </h2>
 
 Filtering and basic search on paginated lists baked with cakephp. The principle is quite simple, we need a form with some few inputs or selects (our filters), and pass those parameters to the $paginate variable on the controller.
 

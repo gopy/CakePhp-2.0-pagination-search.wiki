@@ -37,30 +37,6 @@ Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/
 		</span><span class="pun">?&gt;</span><span class="pln">
 	</span><span class="tag">&lt;/div&gt;</span></pre>
 
-<pre><code>
-#############################################################
-		<?php
-		 // The base url is the url where we'll pass the filter parameters
-		$base_urls = array('controller' => 'movies', 'action' => 'index');
-		echo $this->Form->create("Filter",array('url' => $base_urls, 'class' => 'filter'));
-		// add a select input for each filter. It's a good idea to add a empty value and set
-		// the default option to that.
-		echo $this->Form->input("genre_id", array('label' => 'Genre', 'options' => $genres, 'empty' => '-- All genres --', 'default' => ''));
-		echo $this->Form->input("director_id", array('label' => 'Director', 'options' => $directors, 'empty' => '-- All directors --', 'default' => ''));
-		// Add a basic search 
-		echo $this->Form->input("search", array('label' => 'Search', 'placeholder' => "Search..."));
-
-		echo $this->Form->submit("Valider");
-
-		// To reset all the filters we only need to redirect to the base_url
-		echo "<div class='submit actions'>";
-		echo $this->Html->link("Reset",$base_url);
-		echo "</div>";
-		echo $this->Form->end();
-		?>
-#############################################################
-
-</code></pre>
 
 <h3>The Controller (MoviesController.php)</h3>
 

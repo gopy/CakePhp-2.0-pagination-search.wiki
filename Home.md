@@ -12,8 +12,13 @@ It’s a simple model to paginate a list of movies by the genre or the director.
 Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/12">http://ajithgopi.com/pages/view/12</a>
 
 <h3>The View (index.ctp)</h3>
+
+
 <pre><code>
-<?php
+#############################################################
+<div class="filters">
+		<h3>Filters</h3>
+		<?php
 		// The base url is the url where we'll pass the filter parameters
 		$base_url = array('controller' => 'movies', 'action' => 'index');
 		echo $this->Form->create("Filter",array('url' => $base_url, 'class' => 'filter'));
@@ -32,7 +37,9 @@ Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/
 		echo "</div>";
 		echo $this->Form->end();
 		?>
-	
+	</div>
+#############################################################
+
 </code></pre>
 
 <h3>The Controller (MoviesController.php)</h3>

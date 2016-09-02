@@ -7,14 +7,12 @@ The Data-model
 
 It’s a simple model to paginate a list of movies by the genre or the director. It will include a basic search on the title and description of the movie
 
-<a href="http://ajithgopi.com/thirukurals">Live demo</a>
-<br/>
+<a href="http://ajithgopi.com/thirukurals">Live demo : http://ajithgopi.com/thirukurals</a>
+<br/><br/>
 Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/12">http://ajithgopi.com/pages/view/12</a>
 
-
 <h3>The View (index.ctp)</h3>
-<pre><code>
-<div class="filters">
+<pre><code><div class="filters">
 		<h3>Filters</h3>
 		<?php
 		// The base url is the url where we'll pass the filter parameters
@@ -35,13 +33,11 @@ Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/
 		echo "</div>";
 		echo $this->Form->end();
 		?>
-	</div>
-</code></pre>
+	</div></code></pre>
 
 <h3>The Controller (MoviesController.php)</h3>
 
-<pre><code>
-public function index() {
+<pre><code>public function index() {
 		$conditions = array();
 		//Transform POST into GET
 		if(($this->request->is('post') || $this->request->is('put')) && isset($this->data['Filter'])){

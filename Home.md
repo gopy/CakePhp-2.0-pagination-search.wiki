@@ -1,4 +1,4 @@
-Welcome to the CakePhp-2.0-pagination-search wiki!
+<h1>Welcome to the CakePhp-2.0-pagination-search </h2>
 
 Filtering and basic search on paginated lists baked with cakephp. The principle is quite simple, we need a form with some few inputs or selects (our filters), and pass those parameters to the $paginate variable on the controller.
 
@@ -7,7 +7,12 @@ The Data-model
 
 It’s a simple model to paginate a list of movies by the genre or the director. It will include a basic search on the title and description of the movie
 
-The View (index.ctp)
+<a href="http://ajithgopi.com/thirukurals">Live demo</a>
+<br/>
+Detailed  documentation available here:<a href="http://ajithgopi.com/pages/view/12">http://ajithgopi.com/pages/view/12</a>
+
+
+<h3>The View (index.ctp)</h3>
 <pre><code>
 <div class="filters">
 		<h3>Filters</h3>
@@ -33,7 +38,7 @@ The View (index.ctp)
 	</div>
 </code></pre>
 
-The Controller (MoviesController.php)
+<h3>The Controller (MoviesController.php)</h3>
 
 <pre><code>
 public function index() {
